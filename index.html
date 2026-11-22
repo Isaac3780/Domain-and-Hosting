@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CJS Lines | Domain & Hosting — Business Launch Concierge</title>
+  <meta name="description" content="CJS Lines Business Launch Concierge — from entity registration to digital presence. You Enquire. We Handle. You Launch.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient animated background -->
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+    <canvas id="particle-canvas"></canvas>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="CJS Lines home">
+        <span class="logo__mark">CJS</span>
+        <span class="logo__text">Lines</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#package" class="nav__link">Package</a></li>
+          <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <p class="eyebrow reveal"><i class="fas fa-rocket"></i> Business Launch Concierge</p>
+          <h1 class="hero__title reveal">Your Business Starts Here — <span class="text-gradient">We Take Care of the Rest</span></h1>
+          <p class="hero__subtitle reveal">From entity registration to domain, hosting, website and beyond. One partner, one seamless launch.</p>
+          <div class="hero__ctas reveal">
+            <a href="#package" class="btn btn--primary btn--glow">View Launch Package</a>
+            <a href="#contact" class="btn btn--outline">Enquire Now</a>
+          </div>
+          <p class="hero__tagline reveal"><span class="mono">You Enquire. We Handle. You Launch.</span></p>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="dashboard-card">
+            <div class="dashboard-card__header">
+              <span class="status-dot status-dot--live"></span>
+              <span class="mono dashboard-card__title">Launch Status</span>
+            </div>
+            <ul class="dashboard-card__list">
+              <li><i class="fas fa-check-circle"></i> Entity registered</li>
+              <li><i class="fas fa-check-circle"></i> Domain secured</li>
+              <li><i class="fas fa-check-circle"></i> Hosting configured</li>
+              <li><i class="fas fa-circle-notch fa-pulse status-pulse"></i> Website deploying</li>
+            </ul>
+            <div class="dashboard-card__progress">
+              <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar__fill" style="width: 92%"></div>
+              </div>
+              <span class="mono progress-bar__value">92%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="hero__stats container">
+        <div class="stat reveal">
+          <span class="stat__number mono" data-target="2288">0</span>
+          <span class="stat__label">Launch Package</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__number mono" data-target="6">0</span>
+          <span class="stat__label">Core Services</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__number mono" data-target="1">0</span>
+          <span class="stat__label">Single Partner</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__number mono" data-target="24">0</span>
+          <span class="stat__label">Hour Support</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section--services" id="services">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">What We Do</p>
+          <h2 class="section__title">Everything you need to <span class="text-gradient">go live</span></h2>
+          <p class="section__subtitle">Six integrated services designed to take your business from idea to online presence.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-building"></i></div>
+            <h3 class="service-card__title">New Entity Registration</h3>
+            <p class="service-card__text">Assistance with setting up and registering your new business entity so you are legally ready to operate.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-globe"></i></div>
+            <h3 class="service-card__title">Domain Name & Hosting</h3>
+            <p class="service-card__text">Your own business domain name with reliable hosting arrangement configured by our team.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-laptop-code"></i></div>
+            <h3 class="service-card__title">Website Setup</h3>
+            <p class="service-card__text">A professionally designed static website page to establish your business presence from day one.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-mouse-pointer"></i></div>
+            <h3 class="service-card__title">Interactive Website Features</h3>
+            <p class="service-card__text">Basic interactive functions to help visitors engage with your business and take action.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-shipping-fast"></i></div>
+            <h3 class="service-card__title">Shipping Mode Page</h3>
+            <p class="service-card__text">A dedicated page to present shipping options, delivery arrangements, or logistics services.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-headset"></i></div>
+            <h3 class="service-card__title">Support Account</h3>
+            <p class="service-card__text">Basic support account setup and assistance to keep your business services running smoothly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Launch Package Section -->
+    <section class="section section--package" id="package">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Launch Package</p>
+          <h2 class="section__title">First-Time Business Starter</h2>
+          <p class="section__subtitle">The complete one-time starter package to launch your business online.</p>
+        </div>
+
+        <div class="pricing-wrapper reveal">
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-card__badge">Best Value</div>
+            <h3 class="pricing-card__name">Business Launch Concierge</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">$</span>
+              <span class="pricing-card__amount mono" data-target="2288">0</span>
+              <span class="pricing-card__terms">one-time</span>
+            </div>
+            <p class="pricing-card__description">Everything bundled into one simple, transparent price.</p>
+            <ul class="pricing-card__features">
+              <li><i class="fas fa-check"></i> New entity registration assistance</li>
+              <li><i class="fas fa-check"></i> Domain name</li>
+              <li><i class="fas fa-check"></i> Web hosting setup</li>
+              <li><i class="fas fa-check"></i> Static website page</li>
+              <li><i class="fas fa-check"></i> Interactive features</li>
+              <li><i class="fas fa-check"></i> Shipping mode page</li>
+              <li><i class="fas fa-check"></i> Support account assistance</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--glow btn--block">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section section--process" id="how-it-works">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">How It Works</p>
+          <h2 class="section__title">Simple steps to <span class="text-gradient">launch</span></h2>
+          <p class="section__subtitle">No need to juggle vendors. Pass the enquiry to us and we handle the setup.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__number mono">01</div>
+            <div class="step__content">
+              <h3 class="step__title">You Enquire</h3>
+              <p class="step__text">Share your business idea and requirements through our simple enquiry form or a quick call.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number mono">02</div>
+            <div class="step__content">
+              <h3 class="step__title">We Handle</h3>
+              <p class="step__text">Our team registers your entity, secures your domain, sets up hosting, and builds your website.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number mono">03</div>
+            <div class="step__content">
+              <h3 class="step__title">We Deliver</h3>
+              <p class="step__text">Review your new digital presence, request refinements, and get everything handed over.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number mono">04</div>
+            <div class="step__content">
+              <h3 class="step__title">You Launch</h3>
+              <p class="step__text">Go live with confidence, backed by support and a partner who understands your business.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section--trust" id="why-choose-us">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2 class="section__title">Built for founders who want results</h2>
+          <p class="section__subtitle">Premium service without the premium complexity.</p>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card reveal">
+            <div class="trust-card__icon"><i class="fas fa-handshake"></i></div>
+            <h3 class="trust-card__title">One Partner</h3>
+            <p class="trust-card__text">No chasing multiple vendors. Entity, domain, hosting, website and support — all handled by CJS Lines.</p>
+          </article>
+
+          <article class="trust-card reveal">
+            <div class="trust-card__icon"><i class="fas fa-bolt"></i></div>
+            <h3 class="trust-card__title">Fast Turnaround</h3>
+            <p class="trust-card__text">A structured concierge process designed to get your business online quickly and correctly.</p>
+          </article>
+
+          <article class="trust-card reveal">
+            <div class="trust-card__icon"><i class="fas fa-shield-alt"></i></div>
+            <h3 class="trust-card__title">Reliable Foundation</h3>
+            <p class="trust-card__text">Professional setup, dependable hosting, and support so your business is built on solid ground.</p>
+          </article>
+
+          <article class="trust-card reveal">
+            <div class="trust-card__icon"><i class="fas fa-comments"></i></div>
+            <h3 class="trust-card__title">Human Support</h3>
+            <p class="trust-card__text">Real assistance when you need it. We hear you, understand you, and deliver for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section--testimonials" id="testimonials">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="section__title">What our clients say</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial__quote">"CJS Lines made launching my business effortless. They handled everything from registration to my website, and I could focus on my customers."</p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">SK</div>
+              <div>
+                <cite class="testimonial__name">Sarah K.</cite>
+                <span class="testimonial__role">First-time founder</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial__quote">"Transparent pricing, great communication, and a clean, professional website. Exactly what I needed to get started online."</p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">MR</div>
+              <div>
+                <cite class="testimonial__name">Marcus R.</cite>
+                <span class="testimonial__role">E-commerce startup</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial__quote">"The shipping mode page and support account setup saved me weeks of coordination. Highly recommend for any new business."</p>
+            <footer class="testimonial__author">
+              <div class="testimonial__avatar" aria-hidden="true">JL</div>
+              <div>
+                <cite class="testimonial__name">Jessica L.</cite>
+                <span class="testimonial__role">Logistics consultant</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section--faq" id="faq">
+      <div class="container container--narrow">
+        <div class="section__header reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section__title">Questions? <span class="text-gradient">Answered.</span></h2>
+        </div>
+
+        <div class="accordion reveal" id="accordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq-1">
+              <span>What exactly is included in the $2,288 package?</span>
+              <span class="accordion__icon"><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="accordion__panel" id="faq-1" hidden>
+              <p>The package includes new entity registration assistance, domain name, web hosting setup, a static website page, interactive features, a shipping mode page, and support account assistance.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Do I need to coordinate multiple vendors?</span>
+              <span class="accordion__icon"><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="accordion__panel" id="faq-2" hidden>
+              <p>No. CJS Lines acts as your single concierge partner. We handle the coordination across registration, domain, hosting, and website setup for you.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>How long does the launch process take?</span>
+              <span class="accordion__icon"><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="accordion__panel" id="faq-3" hidden>
+              <p>Timelines vary based on entity registration requirements, but most clients are online within a few weeks of submitting their enquiry.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Can I customise the website design?</span>
+              <span class="accordion__icon"><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="accordion__panel" id="faq-4" hidden>
+              <p>Yes. The package includes a professionally designed static page, and we work with you to align the design with your brand and content.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false" aria-controls="faq-5">
+              <span>What happens after I submit an enquiry?</span>
+              <span class="accordion__icon"><i class="fas fa-plus"></i></span>
+            </button>
+            <div class="accordion__panel" id="faq-5" hidden>
+              <p>Our team will review your requirements and reach out to confirm scope, next steps, and timeline. We keep you informed at every stage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section__title">Ready to launch?</h2>
+          <p class="section__subtitle">Tell us about your business and we will get back to you shortly.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="name" class="form__label">Full Name</label>
+                <input type="text" id="name" name="name" class="form__input" placeholder="Your name" required>
+              </div>
+              <div class="form__group">
+                <label for="email" class="form__label">Email Address</label>
+                <input type="email" id="email" name="email" class="form__input" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__group">
+                <label for="phone" class="form__label">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form__input" placeholder="+1 234 567 890">
+              </div>
+              <div class="form__group">
+                <label for="business" class="form__label">Business Name</label>
+                <input type="text" id="business" name="business" class="form__input" placeholder="Your business name">
+              </div>
+            </div>
+
+            <div class="form__group">
+              <label for="service" class="form__label">Service Interest</label>
+              <select id="service" name="service" class="form__select">
+                <option value="" disabled selected>Select a service</option>
+                <option value="full-package">Full Launch Package ($2,288)</option>
+                <option value="entity-registration">New Entity Registration</option>
+                <option value="domain-hosting">Domain Name & Hosting</option>
+                <option value="website">Website Setup</option>
+                <option value="interactive">Interactive Features</option>
+                <option value="shipping">Shipping Mode Page</option>
+                <option value="support">Support Account</option>
+                <option value="other">Other / Not sure</option>
+              </select>
+            </div>
+
+            <div class="form__group">
+              <label for="message" class="form__label">Message</label>
+              <textarea id="message" name="message" class="form__textarea" rows="5" placeholder="Tell us about your project..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--glow btn--block">Send Enquiry</button>
+
+            <div class="form__success" id="form-success" role="status" aria-live="polite" hidden>
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <strong>Enquiry sent!</strong>
+                <p>Thank you for reaching out. We will be in touch shortly.</p>
+              </div>
+            </div>
+          </form>
+
+          <aside class="contact-info reveal">
+            <div class="info-card">
+              <div class="info-card__icon"><i class="fas fa-envelope"></i></div>
+              <h3 class="info-card__title">Email</h3>
+              <p class="info-card__text"><a href="mailto:hello@cjslines.com">hello@cjslines.com</a></p>
+            </div>
+            <div class="info-card">
+              <div class="info-card__icon"><i class="fas fa-phone"></i></div>
+              <h3 class="info-card__title">Phone</h3>
+              <p class="info-card__text"><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+            </div>
+            <div class="info-card">
+              <div class="info-card__icon"><i class="fas fa-clock"></i></div>
+              <h3 class="info-card__title">Response Time</h3>
+              <p class="info-card__text">Within 1–2 business days</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="logo logo--footer">
+            <span class="logo__mark">CJS</span>
+            <span class="logo__text">Lines</span>
+          </a>
+          <p class="footer__tagline">You Enquire. We Handle. You Launch.</p>
+          <p class="footer__text">From registration to digital presence — your one-stop business launch concierge.</p>
+        </div>
+
+        <div class="footer__nav">
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#package">Package</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@cjslines.com"><i class="fas fa-envelope"></i> hello@cjslines.com</a></li>
+            <li><a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (234) 567-890</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__social">
+          <h4 class="footer__heading">Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> CJS Lines. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
