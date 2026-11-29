@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Website Features | CJS Lines</title>
+  <meta name="description" content="Choose from e-commerce, static, HTML, or Shopee website templates for your business.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <!-- Ambient animated background -->
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb--1"></div>
+    <div class="orb orb--2"></div>
+    <div class="orb orb--3"></div>
+    <canvas id="particle-canvas"></canvas>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="header header--simple" id="header">
+    <div class="container header__inner">
+      <a href="index.html#home" class="logo" aria-label="CJS Lines home">
+        <img class="logo__mark logo__mark--img" src="logo-strips.png" alt="CJS Lines logo" />
+        <span class="logo__text">CJS Lines</span>
+      </a>
+
+      <a href="index.html#services" class="btn btn--outline btn--sm">
+        <i class="fas fa-arrow-left"></i> Back to Main Website
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="section section--templates-hero" id="home">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow"><i class="fas fa-layer-group"></i> Interactive Website Features</p>
+          <h1 class="section__title section__title--large">Choose a website template that fits your business</h1>
+          <p class="section__subtitle">Four ready-to-customise starting points. Pick one and we will build it around your brand, content, and goals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Templates Section -->
+    <section class="section section--templates" id="templates">
+      <div class="container">
+        <div class="templates-grid">
+          <!-- E-commerce Template -->
+          <article class="template-card reveal">
+            <div class="template-card__preview template-card__preview--ecommerce">
+              <i class="fas fa-shopping-bag"></i>
+            </div>
+            <div class="template-card__content">
+              <span class="template-card__tag">Online Store</span>
+              <h3 class="template-card__title">E-commerce Template</h3>
+              <p class="template-card__text">A clean online shop layout with product showcases, categories, and a checkout-ready structure to start selling online.</p>
+              <ul class="template-card__features">
+                <li><i class="fas fa-check"></i> Product catalogue</li>
+                <li><i class="fas fa-check"></i> Category browsing</li>
+                <li><i class="fas fa-check"></i> Shopping cart layout</li>
+                <li><i class="fas fa-check"></i> Mobile responsive</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn--primary btn--block">Choose This Template</a>
+            </div>
+          </article>
+
+          <!-- Static Template -->
+          <article class="template-card reveal">
+            <div class="template-card__preview template-card__preview--static">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="template-card__content">
+              <span class="template-card__tag">Brochure Site</span>
+              <h3 class="template-card__title">Static Business Template</h3>
+              <p class="template-card__text">A professional one-page or multi-page brochure website to introduce your company, services, and contact details.</p>
+              <ul class="template-card__features">
+                <li><i class="fas fa-check"></i> Clean company profile</li>
+                <li><i class="fas fa-check"></i> Services section</li>
+                <li><i class="fas fa-check"></i> Contact form ready</li>
+                <li><i class="fas fa-check"></i> Fast loading</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn--primary btn--block">Choose This Template</a>
+            </div>
+          </article>
+
+          <!-- Custom HTML Template -->
+          <article class="template-card reveal">
+            <div class="template-card__preview template-card__preview--html">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="template-card__content">
+              <span class="template-card__tag">Custom Coded</span>
+              <h3 class="template-card__title">Custom HTML Template</h3>
+              <p class="template-card__text">A hand-coded HTML solution tailored for flexibility. Ideal if you want full control over structure and styling.</p>
+              <ul class="template-card__features">
+                <li><i class="fas fa-check"></i> Hand-written HTML/CSS</li>
+                <li><i class="fas fa-check"></i> Lightweight and fast</li>
+                <li><i class="fas fa-check"></i> Easy to maintain</li>
+                <li><i class="fas fa-check"></i> Custom animations</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn--primary btn--block">Choose This Template</a>
+            </div>
+          </article>
+
+          <!-- Shopee Template -->
+          <article class="template-card reveal">
+            <div class="template-card__preview template-card__preview--shopee">
+              <i class="fas fa-store"></i>
+            </div>
+            <div class="template-card__content">
+              <span class="template-card__tag">Marketplace Link</span>
+              <h3 class="template-card__title">Shopee Store Template</h3>
+              <p class="template-card__text">A bridge page that promotes your Shopee store, highlights featured products, and drives traffic to your marketplace.</p>
+              <ul class="template-card__features">
+                <li><i class="fas fa-check"></i> Shopee store link</li>
+                <li><i class="fas fa-check"></i> Featured products</li>
+                <li><i class="fas fa-check"></i> Promotions banner</li>
+                <li><i class="fas fa-check"></i> Social proof ready</li>
+              </ul>
+              <a href="index.html#contact" class="btn btn--primary btn--block">Choose This Template</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Back CTA Section -->
+    <section class="section section--back-cta">
+      <div class="container">
+        <div class="back-cta reveal">
+          <h2 class="back-cta__title">Not sure which template fits you?</h2>
+          <p class="back-cta__text">Tell us about your business and we will recommend the right starting point.</p>
+          <div class="back-cta__buttons">
+            <a href="index.html#contact" class="btn btn--primary btn--glow">Enquire Now</a>
+            <a href="index.html#services" class="btn btn--outline"><i class="fas fa-arrow-left"></i> Back to Main Website</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html#home" class="logo logo--footer">
+            <img class="logo__mark logo__mark--img" src="logo-strips.png" alt="CJS Lines logo" />
+            <span class="logo__text">CJS Lines</span>
+          </a>
+          <p class="footer__tagline">You Enquire. We Handle. You Launch.</p>
+          <p class="footer__text">From registration to digital presence your one-stop business launch concierge.</p>
+        </div>
+
+        <div class="footer__nav">
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#package">Packages</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@cjslines.com"><i class="fas fa-envelope"></i> hello@cjslines.com</a></li>
+            <li><a href="tel:+1234567890"><i class="fas fa-phone"></i> +1 (234) 567-890</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__social">
+          <h4 class="footer__heading">Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> CJS Lines. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="index.html#home" class="back-to-top" id="back-to-top" aria-label="Back to main website">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

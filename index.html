@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CJS Lines | Domain & Hosting — Business Launch Concierge</title>
-  <meta name="description" content="CJS Lines Business Launch Concierge — from entity registration to digital presence. You Enquire. We Handle. You Launch.">
+  <title>CJS Lines | Domain & Hosting Business Launch Concierge</title>
+  <meta name="description" content="CJS Lines Business Launch Concierge from entity registration to digital presence. You Enquire. We Handle. You Launch.">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 
@@ -39,7 +39,7 @@
         <ul class="nav__list">
           <li><a href="#home" class="nav__link active">Home</a></li>
           <li><a href="#services" class="nav__link">Services</a></li>
-          <li><a href="#package" class="nav__link">Package</a></li>
+          <li><a href="#package" class="nav__link">Packages</a></li>
           <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
           <li><a href="#faq" class="nav__link">FAQ</a></li>
           <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
@@ -58,10 +58,10 @@
       <div class="container hero__container">
         <div class="hero__content">
           <p class="eyebrow reveal"><i class="fas fa-rocket"></i> Business Launch Concierge</p>
-          <h1 class="hero__title reveal">Your Business Starts Here — <span class="text-gradient">We Take Care of the Rest</span></h1>
+          <h1 class="hero__title reveal">Your Business Starts Here <span class="text-gradient">We Take Care of the Rest</span></h1>
           <p class="hero__subtitle reveal">From entity registration to domain, hosting, website and beyond. One partner, one seamless launch.</p>
           <div class="hero__ctas reveal">
-            <a href="#package" class="btn btn--primary btn--glow">View Launch Package</a>
+            <a href="#package" class="btn btn--primary btn--glow">View Launch Packages</a>
             <a href="#contact" class="btn btn--outline">Enquire Now</a>
           </div>
           <p class="hero__tagline reveal"><span class="mono">You Enquire. We Handle. You Launch.</span></p>
@@ -138,10 +138,12 @@
             <p class="service-card__text">A professionally designed static website page to establish your business presence from day one.</p>
           </article>
 
-          <article class="service-card reveal">
+          <article class="service-card reveal service-card--link">
+            <a href="interactive-website-features.html" class="service-card__link-overlay" aria-label="View Interactive Website Features templates"></a>
             <div class="service-card__icon"><i class="fas fa-mouse-pointer"></i></div>
             <h3 class="service-card__title">Interactive Website Features</h3>
             <p class="service-card__text">Basic interactive functions to help visitors engage with your business and take action.</p>
+            <span class="service-card__link">View templates <i class="fas fa-arrow-right"></i></span>
           </article>
 
           <article class="service-card reveal">
@@ -163,12 +165,28 @@
     <section class="section section--package" id="package">
       <div class="container">
         <div class="section__header reveal">
-          <p class="eyebrow">Launch Package</p>
-          <h2 class="section__title">First-Time Business Starter</h2>
-          <p class="section__subtitle">The complete one-time starter package to launch your business online.</p>
+          <p class="eyebrow">Launch Packages</p>
+          <h2 class="section__title">Choose the right start for your business</h2>
+          <p class="section__subtitle">A simple package for going live, or the full concierge experience to launch from scratch.</p>
         </div>
 
         <div class="pricing-wrapper reveal">
+          <div class="pricing-card">
+            <h3 class="pricing-card__name">Web Hosting + Domain Name</h3>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">SGD</span>
+              <span class="pricing-card__amount mono" data-target="588">0</span>
+              <span class="pricing-card__terms">per year</span>
+            </div>
+            <p class="pricing-card__description">Get your business online with a domain name and reliable hosting.</p>
+            <ul class="pricing-card__features">
+              <li><i class="fas fa-check"></i> Domain name</li>
+              <li><i class="fas fa-check"></i> Web hosting setup</li>
+              <li><i class="fas fa-check"></i> Support account assistance</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Enquire Now</a>
+          </div>
+
           <div class="pricing-card pricing-card--featured">
             <div class="pricing-card__badge">Best Value</div>
             <h3 class="pricing-card__name">Business Launch Concierge</h3>
@@ -251,7 +269,7 @@
           <article class="trust-card reveal">
             <div class="trust-card__icon"><i class="fas fa-handshake"></i></div>
             <h3 class="trust-card__title">One Partner</h3>
-            <p class="trust-card__text">No chasing multiple vendors. Entity, domain, hosting, website and support — all handled by CJS Lines.</p>
+            <p class="trust-card__text">No chasing multiple vendors. Entity, domain, hosting, website and support all handled by CJS Lines.</p>
           </article>
 
           <article class="trust-card reveal">
@@ -428,6 +446,7 @@
               <label for="service" class="form__label">Service Interest</label>
               <select id="service" name="service" class="form__select">
                 <option value="" disabled selected>Select a service</option>
+                <option value="hosting-domain">Web Hosting + Domain Name (SGD 588/year)</option>
                 <option value="full-package">Full Launch Package ($2,288)</option>
                 <option value="entity-registration">New Entity Registration</option>
                 <option value="domain-hosting">Domain Name & Hosting</option>
@@ -487,7 +506,7 @@
             <span class="logo__text">CJS Lines</span>
           </a>
           <p class="footer__tagline">You Enquire. We Handle. You Launch.</p>
-          <p class="footer__text">From registration to digital presence — your one-stop business launch concierge.</p>
+          <p class="footer__text">From registration to digital presence your one-stop business launch concierge.</p>
         </div>
 
         <div class="footer__nav">
@@ -495,7 +514,7 @@
           <ul class="footer__links">
             <li><a href="#home">Home</a></li>
             <li><a href="#services">Services</a></li>
-            <li><a href="#package">Package</a></li>
+            <li><a href="#package">Packages</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
